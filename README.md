@@ -17,10 +17,8 @@ I embed executive experience inside engineering businesses and put AI to work wh
 | [Strava Insights](https://github.com/jacob-tzur/strava-insights) | Training analytics: weekly trends, pace and heart-rate charts | Next.js, Strava OAuth, MongoDB |
 | [AI Content Writer](https://github.com/jacob-tzur/ai-content-writer) | Platform-tailored drafts written by Claude, streamed live | Next.js, Claude API |
 | [X Post Generator](https://github.com/jacob-tzur/x-tweet-generator) | Turns one idea (English or Hebrew) into 5 post variations, with history and scheduling | Python, Claude API |
-
-Also in production: a private intake and case-management web app for a child-development clinic (Next.js, MongoDB, Vercel).
-
-Also in production: the NavisLogic website and client portal: intake, CRM, client accounts and private file sharing (HTML, Node.js on Vercel, MongoDB, Vercel Blob).
+| Clinic Intake App *(private, in production)* | Intake and case-management web app for a child-development clinic | Next.js, MongoDB, Vercel |
+| NavisLogic Website & Client Portal *(private, in production)* | Intake, CRM, client accounts and private file sharing | HTML, Node.js on Vercel, MongoDB, Vercel Blob |
 
 ### Background
 - M.Sc. Naval Architecture & Marine Engineering, University of Michigan
