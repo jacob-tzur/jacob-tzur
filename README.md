@@ -20,6 +20,8 @@ I embed executive experience inside engineering businesses and put AI to work wh
 
 Also in production: a private intake and case-management web app for a child-development clinic (Next.js, MongoDB, Vercel).
 
+Also in production: the NavisLogic website and client portal: intake, CRM, client accounts and private file sharing (HTML, Node.js on Vercel, MongoDB, Vercel Blob).
+
 ### Background
 - M.Sc. Naval Architecture & Marine Engineering, University of Michigan
 - B.Sc. Mechanical Engineering, Technion
