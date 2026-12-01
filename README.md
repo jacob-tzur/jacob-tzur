@@ -19,6 +19,7 @@ I embed executive experience inside engineering businesses and put AI to work wh
 | [X Post Generator](https://github.com/jacob-tzur/x-tweet-generator) | Turns one idea (English or Hebrew) into 5 post variations, with history and scheduling | Python, Claude API |
 | Clinic Intake App *(private, in production)* | Intake and case-management web app for a child-development clinic | Next.js, MongoDB, Vercel |
 | NavisLogic Website & Client Portal *(private, in production)* | Intake, CRM, client accounts and private file sharing | HTML, Node.js on Vercel, MongoDB, Vercel Blob |
+| Dashboard *(private)* | Mac desktop dashboard: inbox, calendar, Jira, HubSpot, USD/ILS alert, stock charts, weather and news | Swift, SwiftUI, Swift Charts, Google/Jira/HubSpot APIs |
 
 ### Background
 - M.Sc. Naval Architecture & Marine Engineering, University of Michigan
